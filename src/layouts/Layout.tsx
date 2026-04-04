@@ -2,14 +2,16 @@ import React from 'react';
 import { Layout as AntLayout, Menu, Select } from 'antd';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { SunOutlined, MoonOutlined, LaptopOutlined, AppstoreOutlined } from '@ant-design/icons';
-import { useThemeContext } from '@/hooks/useTheme/useThemeContext';
+import { useAppDispatch, useAppSelector } from '@/store/hooks';
+import { selectThemeMode, setThemeMode } from '@/store/themeSlice';
 
 const { Header, Sider, Content } = AntLayout;
 
 const Layout: React.FC = () => {
   const location = useLocation();
   const currentPath = location.pathname;
-  const { themeMode, changeThemeMode } = useThemeContext();
+  const dispatch = useAppDispatch();
+  const themeMode = useAppSelector(selectThemeMode);
 
   const menuItems = [
     {
@@ -60,7 +62,7 @@ const Layout: React.FC = () => {
           <div style={{ display: 'flex', alignItems: 'center' }}>
             <Select
               defaultValue={themeMode}
-              onChange={changeThemeMode}
+              onChange={value => dispatch(setThemeMode(value))}
               style={{ width: 120 }}
               options={themeOptions}
               optionLabelProp="label"

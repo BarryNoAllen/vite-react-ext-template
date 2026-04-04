@@ -28,12 +28,14 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.1.1",
+    "@reduxjs/toolkit": "^2.11.2",
     "antd": "^6.3.5",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
+    "react-redux": "^9.2.0",
     "react-router-dom": "^7.13.2",
-    "sass": "^1.98.0",
-    "zustand": "^5.0.12"
+    "redux-persist": "^6.0.0",
+    "sass": "^1.98.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",

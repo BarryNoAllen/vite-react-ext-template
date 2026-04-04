@@ -51,7 +51,7 @@ const PermissionStatus: React.FC<PermissionStatusProps> = ({ statusString, permi
                 style={{
                   padding: '4px 8px',
                   borderRadius: 4,
-                  backgroundColor: permission.enabled ? '#f0f9ff' : '#fff2f0',
+                  backgroundColor: 'var(--ant-color-bg-container)',
                   border: `1px solid ${permission.enabled ? '#91d5ff' : '#ffccc7'}`,
                   display: 'flex',
                   justifyContent: 'space-between',
@@ -60,7 +60,12 @@ const PermissionStatus: React.FC<PermissionStatusProps> = ({ statusString, permi
                 }}
               >
                 <span
-                  style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}
+                  style={{
+                    overflow: 'hidden',
+                    textOverflow: 'ellipsis',
+                    whiteSpace: 'nowrap',
+                    color: 'var(--ant-color-text-secondary)',
+                  }}
                 >
                   {permission.name}
                 </span>

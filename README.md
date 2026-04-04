@@ -8,7 +8,7 @@
 - ⚛️ **React 19** - 采用最新的 React 稳定特性，拥抱未来
 - 📘 **TypeScript 5.9** - 严格类型检查，提升代码健壮性与可维护性
 - 🎨 **Ant Design 6** - 企业级 UI 设计体系，支持最新的设计语言
-- 🗃️ **Zustand 5** - 轻量级且强大的状态管理，告别 Redux 样板代码
+- 🗃️ **Redux Toolkit** - 现代化状态管理，简化 Redux 使用
 - 🧭 **React Router 7** - 声明式路由管理，灵活配置
 - 🔧 **工程化规范** - 集成 ESLint + Prettier + Husky + lint-staged + Commitizen
 - 🌓 **主题系统** - 内置亮色/暗色/跟随系统主题切换支持
@@ -54,13 +54,17 @@ vite-react-ext-template/
 ├── src/                          # 源代码目录
 │   ├── assets/                   # 静态资源 (图片, 全局样式)
 │   ├── components/               # 公共组件
+│   │   └── ThemeProvider/        # 主题提供者组件
 │   ├── hooks/                    # 自定义 Hooks
 │   ├── layouts/                  # 全局布局组件
 │   ├── pages/                    # 页面级组件
 │   │   ├── QuickApp/             # 示例页面：快应用查询
 │   │   └── Settings/             # 示例页面：系统设置
 │   ├── routes/                   # 路由配置
-│   ├── store/                    # 全局状态管理 (Zustand)
+│   ├── store/                    # 全局状态管理 (Redux Toolkit)
+│   │   ├── themeSlice.ts         # 主题状态管理
+│   │   ├── hooks.ts              # 类型安全的 Redux hooks
+│   │   └── index.ts              # Redux store 配置
 │   ├── main.tsx                  # 应用入口
 │   └── vite-env.d.ts             # Vite 类型声明
 ├── public/                       # 公共静态资源
@@ -174,7 +178,9 @@ feat: PROJ-123 新增用户登录功能
 - **Vite 8.0.1** - 构建工具
 - **Ant Design 6.3.5** - UI 组件库
 - **React Router 7.13.2** - 路由管理
-- **Zustand 5.0.12** - 状态管理
+- **Redux Toolkit 2.11.2** - 状态管理
+- **React Redux 9.2.0** - React 绑定
+- **Redux Persist 6.0.0** - 状态持久化
 - **SCSS 1.98.0** - 样式预处理
 - **ESLint 9.39.4** - 代码检查
 - **Prettier 3.8.1** - 代码格式化
