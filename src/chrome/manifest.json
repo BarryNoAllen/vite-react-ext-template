@@ -1,0 +1,46 @@
+{
+  "name": "我的插件",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": {
+      "16": "assets/hero.png",
+      "48": "assets/hero.png",
+      "128": "assets/hero.png"
+    }
+  },
+  "host_permissions": ["<all_urls>"],
+  "permissions": [
+    "windows",
+    "scripting",
+    "activeTab",
+    "cookies",
+    "storage",
+    "webRequest",
+    "webRequestBlocking",
+    "tabs",
+    "<all_urls>",
+    "downloads",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["contentScript.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "externally_connectable": {
+    "matches": ["chrome-extension://*/*"]
+  }
+}

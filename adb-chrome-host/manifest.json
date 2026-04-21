@@ -1,0 +1,7 @@
+{ 
+  "name": "com.example.adb_host", 
+  "description": "ADB Controller Host", 
+  "path": "D:\\DevelopmentProject\\web_extension_vite_latest\\adb-chrome-host\\run_host.bat", 
+  "type": "stdio", 
+  "allowed_origins": ["chrome-extension://lmcjdphhgdhhphlolajlbllpiemkpnfa/"] 
+} 
